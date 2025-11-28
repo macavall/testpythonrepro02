@@ -1,0 +1,6 @@
+.venv/
+.venv2/
+.python_packages/
+.vs/
+.vscode/
+local.settings.json
